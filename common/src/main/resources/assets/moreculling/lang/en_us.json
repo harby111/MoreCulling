@@ -33,6 +33,8 @@
 	"moreculling.config.option.itemFrame3FaceCullingRange.tooltip": "Change the distance that this culling starts to work at, may be visible at smaller distances",
 	"moreculling.config.option.paintingCulling": "Painting Culling",
 	"moreculling.config.option.paintingCulling.tooltip": "Culls back and inner faces of the painting",
+	"moreculling.config.option.hideAnimals": "Hide Animals",
+	"moreculling.config.option.hideAnimals.tooltip": "Hides all animals on your client only. They are not rendered, ticked or clickable",
 	"moreculling.config.option.leavesCulling": "Leaves Culling",
 	"moreculling.config.option.leavesCulling.tooltip": "Change the type of culling used for leaves",
 	"moreculling.config.option.leavesCullingAmount": "Leaves Culling Amount",
