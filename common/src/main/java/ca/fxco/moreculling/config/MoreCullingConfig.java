@@ -5,6 +5,7 @@ import ca.fxco.moreculling.api.config.ConfigAdditions;
 import ca.fxco.moreculling.api.config.ConfigOptionImpact;
 import ca.fxco.moreculling.api.config.defaults.ConfigBooleanOption;
 import ca.fxco.moreculling.config.option.LeavesCullingMode;
+import ca.fxco.moreculling.utils.HideAnimalsUtils;
 import it.unimi.dsi.fastutil.objects.Object2BooleanOpenHashMap;
 import me.shedaniel.autoconfig.ConfigData;
 import me.shedaniel.autoconfig.annotation.Config;
@@ -68,7 +69,7 @@ public class MoreCullingConfig implements ConfigData {
     static {
         ConfigAdditions.addOption("general", new ConfigBooleanOption(
                 "moreculling.config.option.hideAnimals",
-                value -> MoreCulling.CONFIG.hideAnimals = value,
+                HideAnimalsUtils::setHideAnimals,
                 () -> MoreCulling.CONFIG.hideAnimals,
                 null,
                 false,
